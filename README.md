@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="./assets/cover.png" alt="Project Cover" />
+</p>
 <div align="center">
 
 # 🚗 Vehicle Counting System
